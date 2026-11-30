@@ -64,9 +64,9 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-ac0a192a280d01e3ff19409a8090d491.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-27f7cc0b348a9e06c6fac3f82026674a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-8d12859fe4ec8279af2d8cb31a470fca.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-27f7cc0b348a9e06c6fac3f82026674a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b32e27ab57f145ce17a8eaf1e16cafed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-909e393e11c6b496b19b6981ff9b8d99.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-b32e27ab57f145ce17a8eaf1e16cafed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -457,6 +457,46 @@ The unit models read and charge by: a word or part of a word <span class="citati
 <div class="csl-left-margin">[3] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/hallucinations">Hallucinations</a>. AI at Yale.</div>
 </div>
 </div></section></div></main> <!-- /main -->
+<script>
+// Local to this repo (not copied from ../claude-code/theme/).
+// Links that leave this site open in a new tab, so the site stays open.
+// Covers page text, navbar, footer and the slide deck. The slides button
+// also opens in a new tab. In-site page links, #anchors, mailto: and
+// download links are left alone. Screen readers hear "(opens in a new tab)".
+(function () {
+  var site = "/ai-overview/";
+  function opensElsewhere(a) {
+    if (a.hasAttribute("download")) return false;
+    var url;
+    try { url = new URL(a.getAttribute("href"), document.baseURI); } catch (e) { return false; }
+    if (url.protocol !== "http:" && url.protocol !== "https:") return false;
+    if (url.origin !== location.origin) return true;
+    if (!url.pathname.startsWith(site) && location.pathname.startsWith(site)) return true;
+    // The deck replaces the site when opened in the same tab.
+    return /\/slides\/slides\.html$/.test(url.pathname) && url.pathname !== location.pathname;
+  }
+  function mark() {
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      if (a.target === "_blank" || !opensElsewhere(a)) return;
+      a.target = "_blank";
+      a.rel = ((a.rel || "") + " noopener").trim();
+      var note = document.createElement("span");
+      note.className = "visually-hidden";
+      note.textContent = " (opens in a new tab)";
+      a.appendChild(note);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mark);
+  else mark();
+})();
+</script>
+<style>
+.reveal .visually-hidden, .visually-hidden {
+  position: absolute !important; width: 1px !important; height: 1px !important;
+  padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important;
+}
+</style>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
