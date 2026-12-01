@@ -1118,7 +1118,7 @@ display:block!important;
 <section id="start-with-your-data" class="slide level2 smaller">
 <h2>Start with your data</h2>
 <table class="caption-top">
-<caption>Data risk levels and approved tools <span class="citation" data-cites="data-classification yale-tools">[<a href="#/sources" role="doc-biblioref" onclick>1</a>, <a href="#/sources" role="doc-biblioref" onclick>9</a>]</span></caption>
+<caption>Data risk levels and approved tools <span class="citation" data-cites="data-classification yale-tools choosing-tool">[<a href="#/sources" role="doc-biblioref" onclick>1</a>, <a href="#/sources" role="doc-biblioref" onclick>9</a>, <a href="#/sources" role="doc-biblioref" onclick>10</a>]</span></caption>
 <colgroup>
 <col style="width: 35%">
 <col style="width: 64%">
@@ -1144,7 +1144,7 @@ display:block!important;
 </tr>
 <tr class="even">
 <td><strong>ePHI</strong></td>
-<td>Only <strong>Clarity Health agents</strong> or <strong>Claude Enterprise HIPAA</strong>, when essential and IRB-covered</td>
+<td>Only <strong>Clarity Health agents</strong> (on a Yale-managed device) or <strong>Claude Enterprise HIPAA</strong>, when essential and IRB-covered</td>
 </tr>
 <tr class="odd">
 <td><strong>NIST 800-171, NIH controlled-access</strong></td>
@@ -1295,7 +1295,7 @@ display:block!important;
 <li><strong>Meter</strong> for yes/no questions; <strong>filters</strong> for study type, journal, sample size</li>
 <li>Checkmark = <strong>open access</strong>; other papers open at the journal, in full on Yale’s network if Yale subscribes</li>
 </ul>
-<p><strong>Limits:</strong> the Meter counts papers rather than weighing them; answers change between modes and runs; not for systematic reviews <span class="citation" data-cites="yale-consensus tay-consensus">[<a href="#/sources" role="doc-biblioref" onclick>10</a>, <a href="#/sources" role="doc-biblioref" onclick>11</a>]</span>.</p>
+<p><strong>Limits:</strong> the Meter counts papers rather than weighing them; answers change between modes and runs; not for systematic reviews <span class="citation" data-cites="yale-consensus tay-consensus">[<a href="#/sources" role="doc-biblioref" onclick>11</a>, <a href="#/sources" role="doc-biblioref" onclick>12</a>]</span>.</p>
 <aside class="notes">
 <p>Demo question: “Do restrictions on flavored e-cigarettes reduce vaping among young people?” Steps are in the instructor guide’s demo script.</p>
 <style type="text/css">
@@ -1317,7 +1317,7 @@ display:block!important;
 <li>Free with Yale Google; <strong>moderate risk</strong></li>
 <li>Up to 50 sources per notebook</li>
 </ul>
-<p><strong>Upload:</strong> open-access papers, your own drafts, lab documents.<br> <strong>Don’t upload:</strong> PDFs from library subscriptions (license terms) or identifiable participant data <span class="citation" data-cites="yale-gemini lib-ai-guidance">[<a href="#/sources" role="doc-biblioref" onclick>12</a>, <a href="#/sources" role="doc-biblioref" onclick>13</a>]</span>.</p>
+<p><strong>Upload:</strong> open-access papers, your own drafts, lab documents.<br> <strong>Don’t upload:</strong> PDFs from library subscriptions (license terms) or identifiable participant data <span class="citation" data-cites="yale-gemini lib-ai-guidance">[<a href="#/sources" role="doc-biblioref" onclick>13</a>, <a href="#/sources" role="doc-biblioref" onclick>14</a>]</span>.</p>
 <aside class="notes">
 <p>Use a notebook prepared in advance with 4–5 open-access PMC papers. Ask for a comparison table and click a citation.</p>
 <style type="text/css">
@@ -1335,12 +1335,14 @@ display:block!important;
 <section id="demo-clarity-and-claude" class="slide level2">
 <h2>Demo: Clarity and Claude</h2>
 <ul>
-<li><strong>Clarity</strong>: free; pick an agent (GPT, Claude or Gemini); web search built into every featured agent; <strong>Beta</strong> agents to try through December <span class="citation" data-cites="yale-clarity clarity-update">[<a href="#/sources" role="doc-biblioref" onclick>14</a>, <a href="#/sources" role="doc-biblioref" onclick>15</a>]</span></li>
+<li><strong>Clarity</strong>: free; pick an agent (GPT, Claude or Gemini); <strong>Beta</strong> agents to try through December <span class="citation" data-cites="yale-clarity clarity-update">[<a href="#/sources" role="doc-biblioref" onclick>15</a>, <a href="#/sources" role="doc-biblioref" onclick>16</a>]</span></li>
+<li><strong>Clarity web search</strong>: built into every featured agent. Keep ePHI and high-risk details out of searches until Yale confirms <span class="citation" data-cites="clarity-update yale-clarity">[<a href="#/sources" role="doc-biblioref" onclick>15</a>, <a href="#/sources" role="doc-biblioref" onclick>16</a>]</span></li>
 <li><strong>Claude Enterprise</strong>: paid license; PubMed connector; HIPAA environment <span class="citation" data-cites="claude-enterprise">[<a href="#/sources" role="doc-biblioref" onclick>4</a>]</span></li>
 <li>Good research uses: code, data cleaning plans, critique of your draft, plain-language summaries</li>
 </ul>
 <aside class="notes">
 <p>Demo: the R code exercise from the Try It page, using fake data. Then the “act as a reviewer” critique prompt.</p>
+<p>Web search: Yale’s Clarity page approves it for up to high-risk data in one place and says low risk only in another, and no page says whether ePHI may go into searches. Until Yale confirms, the slide gives the stricter version.</p>
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1363,17 +1365,17 @@ display:block!important;
 <li><strong>Controlled-access data</strong> (e.g., dbGaP) can’t go into public AI tools</li>
 </ul>
 <div class="small">
-<p>NOT-OD-25-132 <span class="citation" data-cites="nih-not-od-25-132">[<a href="#/sources" role="doc-biblioref" onclick>5</a>]</span> · NOT-OD-23-149 <span class="citation" data-cites="nih-not-od-23-149">[<a href="#/sources" role="doc-biblioref" onclick>16</a>]</span> · NOT-OD-25-081 <span class="citation" data-cites="nih-not-od-25-081">[<a href="#/sources" role="doc-biblioref" onclick>17</a>]</span> · NIH reminder, May 2026 <span class="citation" data-cites="nih-reminder">[<a href="#/sources" role="doc-biblioref" onclick>18</a>]</span></p>
+<p>NOT-OD-25-132 <span class="citation" data-cites="nih-not-od-25-132">[<a href="#/sources" role="doc-biblioref" onclick>5</a>]</span> · NOT-OD-23-149 <span class="citation" data-cites="nih-not-od-23-149">[<a href="#/sources" role="doc-biblioref" onclick>17</a>]</span> · NOT-OD-25-081 <span class="citation" data-cites="nih-not-od-25-081">[<a href="#/sources" role="doc-biblioref" onclick>18</a>]</span> · NIH reminder, May 2026 <span class="citation" data-cites="nih-reminder">[<a href="#/sources" role="doc-biblioref" onclick>19</a>]</span></p>
 </div>
 </section>
 <section id="journals-and-library-content" class="slide level2">
 <h2>Journals and library content</h2>
 <ul>
-<li>AI <strong>can’t be an author</strong>. <strong>Disclose</strong> AI use: which tool, and for what <span class="citation" data-cites="icmje elsevier">[<a href="#/sources" role="doc-biblioref" onclick>6</a>, <a href="#/sources" role="doc-biblioref" onclick>19</a>]</span></li>
-<li>Some publishers, such as Elsevier, <strong>ban AI-generated or AI-altered research images</strong> <span class="citation" data-cites="elsevier">[<a href="#/sources" role="doc-biblioref" onclick>19</a>]</span></li>
+<li>AI <strong>can’t be an author</strong>. <strong>Disclose</strong> AI use: which tool, and for what <span class="citation" data-cites="icmje elsevier">[<a href="#/sources" role="doc-biblioref" onclick>6</a>, <a href="#/sources" role="doc-biblioref" onclick>20</a>]</span></li>
+<li>Some publishers, such as Elsevier, <strong>ban AI-generated or AI-altered research images</strong> <span class="citation" data-cites="elsevier">[<a href="#/sources" role="doc-biblioref" onclick>20</a>]</span></li>
 <li>Check each journal’s own AI policy before you submit</li>
-<li><strong>Library-licensed PDFs:</strong> generally don’t upload them to AI tools <span class="citation" data-cites="lib-ai-guidance">[<a href="#/sources" role="doc-biblioref" onclick>13</a>]</span></li>
-<li><strong>Patient data:</strong> only when essential and IRB-covered <span class="citation" data-cites="ai-safely">[<a href="#/sources" role="doc-biblioref" onclick>20</a>]</span></li>
+<li><strong>Library-licensed PDFs:</strong> generally don’t upload them to AI tools <span class="citation" data-cites="lib-ai-guidance">[<a href="#/sources" role="doc-biblioref" onclick>14</a>]</span></li>
+<li><strong>Patient data:</strong> only when essential and IRB-covered <span class="citation" data-cites="ai-safely">[<a href="#/sources" role="doc-biblioref" onclick>21</a>]</span></li>
 </ul>
 <aside class="notes">
 <p>Tip: keep a short log of what tool you used, when and for what. It makes disclosure statements easy.</p>
@@ -1391,7 +1393,7 @@ display:block!important;
 </section>
 <section id="write-a-better-prompt" class="slide level2">
 <h2>Write a better prompt</h2>
-<p><strong>Task</strong> · <strong>Context</strong> · <strong>Examples</strong> · <strong>Format</strong> · <strong>Tone</strong> (adapted from Yale’s prompting guide <span class="citation" data-cites="prompting-guide">[<a href="#/sources" role="doc-biblioref" onclick>21</a>]</span>)</p>
+<p><strong>Task</strong> · <strong>Context</strong> · <strong>Examples</strong> · <strong>Format</strong> · <strong>Tone</strong> (adapted from Yale’s prompting guide <span class="citation" data-cites="prompting-guide">[<a href="#/sources" role="doc-biblioref" onclick>22</a>]</span>)</p>
 <blockquote>
 <p>Act as an NIH study section reviewer in tobacco regulatory science. Here’s a draft Specific Aims paragraph. List its three biggest weaknesses and how to address each. Don’t rewrite it.</p>
 </blockquote>
@@ -1450,41 +1452,44 @@ display:block!important;
 <div id="ref-data-classification" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[9] </div><div class="csl-right-inline"><a href="https://cybersecurity.yale.edu/data-classification">Data Classification Guideline (1604 GD.01)</a>. Yale Cybersecurity.</div>
 </div>
+<div id="ref-choosing-tool" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[10] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/health-sciences/choosing-the-right-ai-tool">Choosing the Right AI Tool for Clinical Health Care and Research</a>. AI at Yale.</div>
+</div>
 <div id="ref-yale-consensus" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[10] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/consensus">Consensus</a>. AI at Yale.</div>
+<div class="csl-left-margin">[11] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/consensus">Consensus</a>. AI at Yale.</div>
 </div>
 <div id="ref-tay-consensus" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[11] </div><div class="csl-right-inline"><a href="https://aarontay.substack.com/p/a-2025-deep-dive-of-consensus-promises">A 2025 Deep Dive of Consensus: Promises and Pitfalls in AI-Powered Academic Search</a>. Aaron Tay’s Musings about Librarianship, November 15, 2025.</div>
+<div class="csl-left-margin">[12] </div><div class="csl-right-inline"><a href="https://aarontay.substack.com/p/a-2025-deep-dive-of-consensus-promises">A 2025 Deep Dive of Consensus: Promises and Pitfalls in AI-Powered Academic Search</a>. Aaron Tay’s Musings about Librarianship, November 15, 2025.</div>
 </div>
 <div id="ref-yale-gemini" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[12] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/google-gemini">Google Gemini for Education and NotebookLM</a>. AI at Yale.</div>
+<div class="csl-left-margin">[13] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/google-gemini">Google Gemini for Education and NotebookLM</a>. AI at Yale.</div>
 </div>
 <div id="ref-lib-ai-guidance" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[13] </div><div class="csl-right-inline"><a href="https://library.yale.edu/help-and-research-support/research-support/using-ai-research/ai-guidance-library-resources">AI Guidance for Library Resources</a>. Yale Library.</div>
+<div class="csl-left-margin">[14] </div><div class="csl-right-inline"><a href="https://library.yale.edu/help-and-research-support/research-support/using-ai-research/ai-guidance-library-resources">AI Guidance for Library Resources</a>. Yale Library.</div>
 </div>
 <div id="ref-yale-clarity" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[14] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/clarity-platform">Clarity Platform</a>. AI at Yale.</div>
+<div class="csl-left-margin">[15] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/clarity-platform">Clarity Platform</a>. AI at Yale.</div>
 </div>
 <div id="ref-clarity-update" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[15] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/posts/2026-11-18-clarity-update-new-web-search-and-preview-of-beta-agents">Clarity update: new web search and preview of beta agents</a>. AI at Yale, November 18, 2026.</div>
+<div class="csl-left-margin">[16] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/posts/2026-11-18-clarity-update-new-web-search-and-preview-of-beta-agents">Clarity update: new web search and preview of beta agents</a>. AI at Yale, November 18, 2026.</div>
 </div>
 <div id="ref-nih-not-od-23-149" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[16] </div><div class="csl-right-inline"><a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html">NOT-OD-23-149: The Use of Generative Artificial Intelligence Technologies is Prohibited for the NIH Peer Review Process</a>. NIH Grants and Funding.</div>
+<div class="csl-left-margin">[17] </div><div class="csl-right-inline"><a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html">NOT-OD-23-149: The Use of Generative Artificial Intelligence Technologies is Prohibited for the NIH Peer Review Process</a>. NIH Grants and Funding.</div>
 </div>
 <div id="ref-nih-not-od-25-081" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[17] </div><div class="csl-right-inline"><a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-081.html">NOT-OD-25-081: Protecting Human Genomic Data when Developing Generative Artificial Intelligence Tools and Applications</a>. NIH Grants and Funding.</div>
+<div class="csl-left-margin">[18] </div><div class="csl-right-inline"><a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-081.html">NOT-OD-25-081: Protecting Human Genomic Data when Developing Generative Artificial Intelligence Tools and Applications</a>. NIH Grants and Funding.</div>
 </div>
 <div id="ref-nih-reminder" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[18] </div><div class="csl-right-inline"><a href="https://www.grants.nih.gov/news-events/nih-extramural-nexus-news/2026/05/helpful-reminders-to-ensure-integrity-of-nih-supported-research-when-using-artificial-intelligence">Helpful Reminders to Ensure Integrity of NIH-Supported Research When Using Artificial Intelligence</a>. NIH Extramural Nexus, May 2026.</div>
+<div class="csl-left-margin">[19] </div><div class="csl-right-inline"><a href="https://www.grants.nih.gov/news-events/nih-extramural-nexus-news/2026/05/helpful-reminders-to-ensure-integrity-of-nih-supported-research-when-using-artificial-intelligence">Helpful Reminders to Ensure Integrity of NIH-Supported Research When Using Artificial Intelligence</a>. NIH Extramural Nexus, May 2026.</div>
 </div>
 <div id="ref-elsevier" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[19] </div><div class="csl-right-inline"><a href="https://www.elsevier.com/connect/updated-generative-ai-policies-for-journals-supporting-responsible-use-while-protecting-trust">Generative AI policies for journals: Responsible use for authors</a>. Elsevier, August 18, 2026.</div>
+<div class="csl-left-margin">[20] </div><div class="csl-right-inline"><a href="https://www.elsevier.com/connect/updated-generative-ai-policies-for-journals-supporting-responsible-use-while-protecting-trust">Generative AI policies for journals: Responsible use for authors</a>. Elsevier, August 18, 2026.</div>
 </div>
 <div id="ref-ai-safely" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[20] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/health-sciences/using-ai-safely-and-responsibly-in-health-care">Using AI Safely and Responsibly in Health Care and Research</a>. AI at Yale.</div>
+<div class="csl-left-margin">[21] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/health-sciences/using-ai-safely-and-responsibly-in-health-care">Using AI Safely and Responsibly in Health Care and Research</a>. AI at Yale.</div>
 </div>
 <div id="ref-prompting-guide" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[21] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/clarity-platform/prompting-guide">Clarity Prompting Guide</a>. AI at Yale.</div>
+<div class="csl-left-margin">[22] </div><div class="csl-right-inline"><a href="https://ai.yale.edu/yales-ai-tools-and-resources/clarity-platform/prompting-guide">Clarity Prompting Guide</a>. AI at Yale.</div>
 </div>
 </div>
 </section>
