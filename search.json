@@ -233,35 +233,35 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "AI Tools at Yale for Researchers",
+    "title": "AI Tools at Yale",
     "section": "",
     "text": "Skip to main content\nYale now provides several generative AI tools, not just one. They differ in what data you may put into them, what they can do (web search, file uploads, literature search), and whether they cost anything. This site helps you pick the right one and use it within NIH, journal and Yale rules."
   },
   {
     "objectID": "index.html#what-youll-learn",
     "href": "index.html#what-youll-learn",
-    "title": "AI Tools at Yale for Researchers",
+    "title": "AI Tools at Yale",
     "section": "What you’ll learn",
     "text": "What you’ll learn\n\nPick the right Yale-provided AI tool for a task, starting from the data involved\nUse Consensus and NotebookLM for literature work, and know where they fall short\nFollow NIH, journal and Yale rules on AI use: disclosure, citations and data\nWrite a structured prompt and check what comes back"
   },
   {
     "objectID": "index.html#start-with-your-data",
     "href": "index.html#start-with-your-data",
-    "title": "AI Tools at Yale for Researchers",
+    "title": "AI Tools at Yale",
     "section": "Start with your data",
     "text": "Start with your data\nBefore choosing a tool, ask: what is the most sensitive thing I’m about to paste or upload? Then use a tool approved for that level. These are Yale’s data risk levels and the tools Yale approves for each [1, 2].\n\nWhich Yale AI tools you may use, by data risk level\n\n\n\n\n\n\n\nYour data\nExamples\nYale tools approved for it\n\n\n\n\nLow risk (public)\nPublished papers’ abstracts, public datasets, your general question\nAll tools below, including Consensus\n\n\nModerate risk\nUnpublished drafts, internal documents, non-identifiable research data\nCopilot Chat, Gemini, NotebookLM, GitHub Copilot, plus everything in the next row\n\n\nHigh risk\nIdentifiable human-subjects data, confidential data\nClarity, Claude Enterprise, Zoom AI Companion, Microsoft 365 Copilot (with Work IQ on)\n\n\nePHI (patient health information)\nData covered by HIPAA\nOnly Clarity’s Health agents (by request) or Claude Enterprise’s HIPAA environment, and only when it’s essential and covered by your IRB protocol [3–5]\n\n\nNot in any of these\nNIST 800-171 controlled data; NIH controlled-access data (e.g., dbGaP)\nCheck your data use agreement and ask first [6, 7]\n\n\n\n\n\n\n\n\n\nWarningFree public tools are not on this list\n\n\n\nPersonal ChatGPT, Gemini or Claude accounts, Perplexity, Elicit and similar tools are only for low-risk (public) data. Don’t paste unpublished results, manuscripts under review, grant applications you’re reviewing, or participant data into them. Treat anything you enter as if it will become public [2, 8]."
   },
   {
     "objectID": "index.html#pages-on-this-site",
     "href": "index.html#pages-on-this-site",
-    "title": "AI Tools at Yale for Researchers",
+    "title": "AI Tools at Yale",
     "section": "Pages on this site",
     "text": "Pages on this site\n\n\n\nPage\nWhat’s there\n\n\n\n\nYale’s Tools\nEach Yale tool: how to get it, cost, what it does, data level\n\n\nLiterature Tools\nConsensus, NotebookLM and others: what they’re good for and their limits\n\n\nRules\nNIH, journals, Yale data and library-licensed content\n\n\nPrompting\nA prompt structure that works, and a checklist for checking output\n\n\nTry It\nHands-on exercises, with examples for different groups\n\n\nSlides\nThe session slides, to view or download\n\n\nResources\nKey terms, Yale guidance pages and where to get help"
   },
   {
     "objectID": "index.html#about-this-session",
     "href": "index.html#about-this-session",
-    "title": "AI Tools at Yale for Researchers",
+    "title": "AI Tools at Yale",
     "section": "About this session",
     "text": "About this session\nCreated by Justin DeMayo at the Cushing/Whitney Medical Library, Yale School of Medicine. It replaces the earlier “Gaining Clarity on the AI Landscape at Yale” session. To book it for your group, or to send corrections, email justin.demayo@yale.edu."
   },
