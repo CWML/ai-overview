@@ -4,28 +4,21 @@
     "href": "slides/slides.html#today-youll-learn-to",
     "title": "AI Tools at Yale for Researchers",
     "section": "Today you’ll learn to",
-    "text": "Today you’ll learn to\n\nPick the right Yale AI tool, starting from your data\nUse Consensus and NotebookLM for literature work, and know their limits\nFollow NIH, journal and Yale rules on AI use\nWrite a structured prompt and check what comes back\n\n\nQuick poll (hands or chat): Who has used Clarity? ChatGPT or Claude on a personal account? Consensus? Who has used AI for something they submitted, like a grant, a paper or an abstract?\nMention that everything on these slides is on the website in the footer, with links."
+    "text": "Today you’ll learn to\n\nPick the right Yale AI tool, starting from your data\nFollow NIH, journal and Yale rules on AI use\nWrite a structured prompt and check what comes back\nTry Clarity and Consensus as we go, and see NotebookLM\n\n\nPost the site link in the chat now.\nQuick poll (hands or chat): Who has used Clarity? Consensus? ChatGPT or Claude on a personal account? Who has already signed in to Clarity and Consensus today? Anyone who hasn’t can do it while we cover the data table."
   },
   {
     "objectID": "slides/slides.html#whats-changed-since-2025",
     "href": "slides/slides.html#whats-changed-since-2025",
     "title": "AI Tools at Yale for Researchers",
     "section": "What’s changed since 2025",
-    "text": "What’s changed since 2025\n\nMore tools. Claude Enterprise, Microsoft 365 Copilot and Consensus joined Clarity, Copilot Chat, Gemini and NotebookLM [1]\nNew Clarity (October 2026): new models, web search, image generation, voice, custom agents [2]\nPatient data now has approved options: Clarity Health agents and Claude Enterprise’s HIPAA environment [3, 4]\nNew rules from NIH and journals on AI-written applications and papers [5, 6]\n\n\nIf people took the old “Gaining Clarity” session: GPT-4o, Claude 3.5 and “no web search” are all out of date."
-  },
-  {
-    "objectID": "slides/slides.html#five-terms-worth-knowing",
-    "href": "slides/slides.html#five-terms-worth-knowing",
-    "title": "AI Tools at Yale for Researchers",
-    "section": "Five terms worth knowing",
-    "text": "Five terms worth knowing\n\nKey terms [7, 8]\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nModel\nThe AI itself: GPT, Claude, Gemini. New versions every few months\n\n\nAgent\nA model that can take steps: search, run code, use tools. In Clarity, the menu of models\n\n\nHallucination\nA confident answer that’s false, such as a made-up citation\n\n\nWeb search\nAnswers based on current web pages, with links, rather than training data alone\n\n\nDeep research\nMany searches, read and summarized into a long, sourced report"
+    "text": "What’s changed since 2025\n\nMore tools. Claude Enterprise, Microsoft 365 Copilot and Consensus joined Clarity, Copilot Chat, Gemini and NotebookLM [1]\nNew Clarity (October 2026): new models, web search, image generation, voice, custom agents [2]\nPatient data now has approved options: Clarity Health agents and Claude Enterprise’s HIPAA environment [3, 4]\nNew rules from NIH and journals on AI-written applications and papers [5, 6]\n\n\nKeep this to about two minutes. If people took the old “Gaining Clarity” session: GPT-4o, Claude 3.5 and “no web search” are all out of date.\nKey terms (model, agent, hallucination, web search, deep research) are on a backup slide after Questions, if anyone asks."
   },
   {
     "objectID": "slides/slides.html#start-with-your-data",
     "href": "slides/slides.html#start-with-your-data",
     "title": "AI Tools at Yale for Researchers",
     "section": "Start with your data",
-    "text": "Start with your data\n\nData risk levels and approved tools [1, 9, 10]\n\n\n\n\n\n\nYour data\nYale tools approved for it\n\n\n\n\nLow: public info, published abstracts\nEverything, including Consensus\n\n\nModerate: unpublished drafts, non-identifiable data\nCopilot Chat, Gemini, NotebookLM, GitHub Copilot, + the row below\n\n\nHigh: identifiable human-subjects data\nClarity, Claude Enterprise, Zoom AI Companion, M365 Copilot (Work IQ on)\n\n\nePHI\nOnly Clarity Health agents (on a Yale-managed device) or Claude Enterprise HIPAA, when essential and IRB-covered\n\n\nNIST 800-171, NIH controlled-access\nCheck your agreement and ask first\n\n\n\nPersonal ChatGPT, Gemini, Claude, Perplexity, Elicit: public information only.\n\nThis is the most important slide. Ask: what’s the most sensitive thing I’m about to paste or upload? Then pick a tool approved for that level.\nUnpublished results and manuscripts are at least moderate risk, so Consensus and personal accounts are out for them."
+    "text": "Start with your data\n\nData risk levels and approved tools [1, 7, 8]\n\n\n\n\n\n\nYour data\nYale tools approved for it\n\n\n\n\nLow: public info, published abstracts\nEverything, including Consensus\n\n\nModerate: unpublished drafts, non-identifiable data\nCopilot Chat, Gemini, NotebookLM, GitHub Copilot, + the row below\n\n\nHigh: identifiable human-subjects data\nClarity, Claude Enterprise, Zoom AI Companion, M365 Copilot (Work IQ on)\n\n\nePHI\nOnly Clarity Health agents (on a Yale-managed device) or Claude Enterprise HIPAA, when essential and IRB-covered\n\n\nNIST 800-171, NIH controlled-access\nCheck your agreement and ask first\n\n\n\nPersonal ChatGPT, Gemini, Claude, Perplexity, Elicit: public information only.\n\nThis is the most important slide. Ask: what’s the most sensitive thing I’m about to paste or upload? Then pick a tool approved for that level.\nUnpublished results and manuscripts are at least moderate risk, so Consensus and personal accounts are out for them."
   },
   {
     "objectID": "slides/slides.html#yales-tools-at-a-glance",
@@ -42,60 +35,74 @@
     "text": "Which tool for which research task?\n\nTasks and suggested tools\n\n\n\n\n\n\nTask\nStart with\n\n\n\n\n“What does the research say about…?”\nConsensus, then PubMed\n\n\nCompare a set of papers I’ve chosen\nNotebookLM (open-access PDFs)\n\n\nDraft, edit or critique my own writing\nClarity or Claude Enterprise\n\n\nWrite or debug R, Stata or Python code\nClarity, Claude Enterprise, GitHub Copilot; on the cluster, YCRC coding agents\n\n\nCurrent events, policy, web overviews\nGemini Deep Research, Clarity with web search\n\n\nSystematic or scoping review\nA librarian and a documented database search"
   },
   {
-    "objectID": "slides/slides.html#demo-consensus",
-    "href": "slides/slides.html#demo-consensus",
-    "title": "AI Tools at Yale for Researchers",
-    "section": "Demo: Consensus",
-    "text": "Demo: Consensus\n\nSign up at consensus.app with your Yale email. Low-risk data only\nYale trial runs through December 31, 2026\nMeter for yes/no questions; filters for study type, journal, sample size\nCheckmark = open access; other papers open at the journal, in full on Yale’s network if Yale subscribes\n\nLimits: the Meter counts papers rather than weighing them; answers change between modes and runs; not for systematic reviews [11, 12].\n\nDemo question: “Do restrictions on flavored e-cigarettes reduce vaping among young people?” Steps are in the instructor guide’s demo script."
-  },
-  {
-    "objectID": "slides/slides.html#demo-notebooklm",
-    "href": "slides/slides.html#demo-notebooklm",
-    "title": "AI Tools at Yale for Researchers",
-    "section": "Demo: NotebookLM",
-    "text": "Demo: NotebookLM\n\nAnswers only from the sources you add, with clickable citations\nFree with Yale Google; moderate risk\nUp to 50 sources per notebook\n\nUpload: open-access papers, your own drafts, lab documents. Don’t upload: PDFs from library subscriptions (license terms) or identifiable participant data [13, 14].\n\nUse a notebook prepared in advance with 4–5 open-access PMC papers. Ask for a comparison table and click a citation."
-  },
-  {
-    "objectID": "slides/slides.html#demo-clarity-and-claude",
-    "href": "slides/slides.html#demo-clarity-and-claude",
-    "title": "AI Tools at Yale for Researchers",
-    "section": "Demo: Clarity and Claude",
-    "text": "Demo: Clarity and Claude\n\nClarity: free; pick an agent (GPT, Claude or Gemini); Beta agents to try through December [15, 16]\nClarity web search: built into every featured agent. Keep ePHI and high-risk details out of searches until Yale confirms [15, 16]\nClaude Enterprise: paid license; PubMed connector; HIPAA environment [4]\nGood research uses: code, data cleaning plans, critique of your draft, plain-language summaries\n\n\nDemo: the R code exercise from the Try It page, using fake data. Then the “act as a reviewer” critique prompt.\nWeb search: Yale’s Clarity page approves it for up to high-risk data in one place and says low risk only in another, and no page says whether ePHI may go into searches. Until Yale confirms, the slide gives the stricter version."
-  },
-  {
     "objectID": "slides/slides.html#nih-rules",
     "href": "slides/slides.html#nih-rules",
     "title": "AI Tools at Yale for Researchers",
     "section": "NIH rules",
-    "text": "NIH rules\n\nApplications “substantially developed by AI” won’t be considered. NIH uses detection tools\nSix applications per PI per year\nAI-invented references presented as real could be data fabrication\nNo AI in peer review. Never paste an application you’re reviewing into AI\nControlled-access data (e.g., dbGaP) can’t go into public AI tools\n\n\nNOT-OD-25-132 [5] · NOT-OD-23-149 [17] · NOT-OD-25-081 [18] · NIH reminder, May 2026 [19]"
+    "text": "NIH rules\n\nApplications “substantially developed by AI” won’t be considered. NIH uses detection tools\nSix applications per PI per year\nAI-invented references presented as real could be data fabrication\nNo AI in peer review. Never paste an application you’re reviewing into AI\nControlled-access data (e.g., dbGaP) can’t go into public AI tools\n\n\nNOT-OD-25-132 [5] · NOT-OD-23-149 [9] · NOT-OD-25-081 [10] · NIH reminder, May 2026 [11]"
   },
   {
     "objectID": "slides/slides.html#journals-and-library-content",
     "href": "slides/slides.html#journals-and-library-content",
     "title": "AI Tools at Yale for Researchers",
     "section": "Journals and library content",
-    "text": "Journals and library content\n\nAI can’t be an author. Disclose AI use: which tool, and for what [6, 20]\nSome publishers, such as Elsevier, ban AI-generated or AI-altered research images [20]\nCheck each journal’s own AI policy before you submit\nLibrary-licensed PDFs: generally don’t upload them to AI tools [14]\nPatient data: only when essential and IRB-covered [21]\n\n\nTip: keep a short log of what tool you used, when and for what. It makes disclosure statements easy."
+    "text": "Journals and library content\n\nAI can’t be an author. Disclose AI use: which tool, and for what [6, 12]\nSome publishers, such as Elsevier, ban AI-generated or AI-altered research images [12]\nCheck each journal’s own AI policy before you submit\nLibrary-licensed PDFs: generally don’t upload them to AI tools [13]\nPatient data: only when essential and IRB-covered [14]\n\n\nTip: keep a short log of what tool you used, when and for what. It makes disclosure statements easy."
   },
   {
     "objectID": "slides/slides.html#write-a-better-prompt",
     "href": "slides/slides.html#write-a-better-prompt",
     "title": "AI Tools at Yale for Researchers",
     "section": "Write a better prompt",
-    "text": "Write a better prompt\nTask · Context · Examples · Format · Tone (adapted from Yale’s prompting guide [22])\n\nAct as an NIH study section reviewer in tobacco regulatory science. Here’s a draft Specific Aims paragraph. List its three biggest weaknesses and how to address each. Don’t rewrite it.\n\nThen check: citations exist and say what’s claimed · numbers recalculated · code tested · current enough?\n\nPoint out the example asks for critique, not a rewrite. That keeps the writing the researcher’s own."
+    "text": "Write a better prompt\nTask · Context · Examples · Format · Tone (adapted from Yale’s prompting guide [15])\n\nAct as an NIH study section reviewer in tobacco regulatory science. Here’s a draft Specific Aims paragraph. List its three biggest weaknesses and how to address each. Don’t rewrite it.\n\nThen check: citations exist and say what’s claimed · numbers recalculated · code tested · current enough?\n\nPoint out the example asks for critique, not a rewrite. That keeps the writing the researcher’s own. We’ll run this prompt together in Clarity in a minute."
   },
   {
-    "objectID": "slides/slides.html#your-turn",
-    "href": "slides/slides.html#your-turn",
+    "objectID": "slides/slides.html#try-it-together",
+    "href": "slides/slides.html#try-it-together",
     "title": "AI Tools at Yale for Researchers",
-    "section": "Your turn",
-    "text": "Your turn\nOpen cwml.github.io/ai-overview → Try It\n\nAsk Consensus a question from your field; filter; open three papers\nBuild a NotebookLM notebook from open-access papers\nHave Clarity write and test R code on fake data\n\nPublic or made-up data only today."
+    "section": "Try it together",
+    "text": "Try it together\nOpen cwml.github.io/ai-overview → Try It (prompts to copy)\n\nSign in to Clarity (clarity-ai.yale.edu) and Consensus (consensus.app) with your Yale account [16, 17]\nFollow along with me, or go at your own pace\nPublic or made-up data only today\n\n\nAbout 17 minutes for the three tools: Clarity 7, Consensus 7, NotebookLM 2–3. Steps are in the instructor guide’s demo script.\nOnline: ask people to post in the chat what they got. In the room: walk around once while people try each tool."
+  },
+  {
+    "objectID": "slides/slides.html#try-it-clarity",
+    "href": "slides/slides.html#try-it-clarity",
+    "title": "AI Tools at Yale for Researchers",
+    "section": "Try it: Clarity",
+    "text": "Try it: Clarity\n\nClarity: free; pick an agent (GPT, Claude or Gemini); Beta agents to try through December [16, 18]\nWeb search: built into every featured agent. Keep ePHI and high-risk details out of searches until Yale confirms [16, 18]\nClaude Enterprise: paid license; PubMed connector; HIPAA environment [4]\n\n\n\n\n\n\n\n\nYour turn\n\n\nPaste the reviewer prompt from the last slide (it’s on Try It) with a published abstract from PubMed in place of the aims. Then ask a follow-up: Which weakness matters most?\n\n\n\n\n\nWeb search: Yale’s Clarity page approves it for up to high-risk data in one place and says low risk only in another, and no page says whether ePHI may go into searches. Until Yale confirms, the slide gives the stricter version.\nA published abstract keeps to today’s public-data rule. Mention that their own unpublished drafts are fine in Clarity afterwards (approved up to high risk). Don’t show Claude Enterprise live unless the room has licenses; mention the PubMed connector and move on."
+  },
+  {
+    "objectID": "slides/slides.html#try-it-consensus",
+    "href": "slides/slides.html#try-it-consensus",
+    "title": "AI Tools at Yale for Researchers",
+    "section": "Try it: Consensus",
+    "text": "Try it: Consensus\n\nLow-risk data only. Yale trial runs through December 31, 2026\nMeter for yes/no questions; filters for study type, journal, sample size\nCheckmark = open access; other papers open at the journal, in full on Yale’s network if Yale subscribes\n\nLimits: the Meter counts papers rather than weighing them; answers change between modes and runs; not for systematic reviews [17, 19].\n\n\n\n\n\n\n\nYour turn\n\n\nAsk the flavored e-cigarette question on Try It, or a yes/no question from your field. Filter to systematic reviews. Does the answer change?\n\n\n\n\n\nAsk the room: what does “Yes 60%” actually mean? It’s a count of papers, not a weighing of evidence."
+  },
+  {
+    "objectID": "slides/slides.html#watch-notebooklm",
+    "href": "slides/slides.html#watch-notebooklm",
+    "title": "AI Tools at Yale for Researchers",
+    "section": "Watch: NotebookLM",
+    "text": "Watch: NotebookLM\n\nAnswers only from the sources you add, with clickable citations\nFree with Yale Google; moderate risk\nUp to 50 sources per notebook\n\nUpload: open-access papers, your own drafts, lab documents. Don’t upload: PDFs from library subscriptions (license terms) or identifiable participant data [13, 20].\n\nShow only (2–3 minutes): building a notebook takes too long to do together. Use a notebook prepared in advance with 4–5 open-access PMC papers. Ask for a comparison table and click a citation."
+  },
+  {
+    "objectID": "slides/slides.html#after-today",
+    "href": "slides/slides.html#after-today",
+    "title": "AI Tools at Yale for Researchers",
+    "section": "After today",
+    "text": "After today\nOn cwml.github.io/ai-overview → Try It:\n\nBuild a NotebookLM notebook from 3–5 open-access papers; ask for a comparison table\nHave Clarity write and test R code on fake data\nAsk Clarity with web search what NIH has said about AI; open every link\n\nBefore real data goes in, check the data table."
   },
   {
     "objectID": "slides/slides.html#sources",
     "href": "slides/slides.html#sources",
     "title": "AI Tools at Yale for Researchers",
     "section": "Sources",
-    "text": "Sources\n\n\n[1] Yale’s AI Tools and Resources. AI at Yale.\n\n\n[2] Release Notes v1.0.0. AI at Yale, September 30, 2026.\n\n\n[3] Now Available: New Clarity Chatbots Approved for ePHI Use Cases. AI at Yale, August 13, 2026.\n\n\n[4] Now Available: Claude Enterprise Licenses at Yale. AI at Yale, September 15, 2026.\n\n\n[5] NOT-OD-25-132: Supporting Fairness and Originality in NIH Research Applications. NIH Grants and Funding.\n\n\n[6] Use of AI by Authors. ICMJE Recommendations.\n\n\n[7] Clarity Glossary. AI at Yale.\n\n\n[8] Hallucinations. AI at Yale.\n\n\n[9] Data Classification Guideline (1604 GD.01). Yale Cybersecurity.\n\n\n[10] Choosing the Right AI Tool for Clinical Health Care and Research. AI at Yale.\n\n\n[11] Consensus. AI at Yale.\n\n\n[12] A 2025 Deep Dive of Consensus: Promises and Pitfalls in AI-Powered Academic Search. Aaron Tay’s Musings about Librarianship, November 15, 2025.\n\n\n[13] Google Gemini for Education and NotebookLM. AI at Yale.\n\n\n[14] AI Guidance for Library Resources. Yale Library.\n\n\n[15] Clarity Platform. AI at Yale.\n\n\n[16] Clarity update: new web search and preview of beta agents. AI at Yale, November 18, 2026.\n\n\n[17] NOT-OD-23-149: The Use of Generative Artificial Intelligence Technologies is Prohibited for the NIH Peer Review Process. NIH Grants and Funding.\n\n\n[18] NOT-OD-25-081: Protecting Human Genomic Data when Developing Generative Artificial Intelligence Tools and Applications. NIH Grants and Funding.\n\n\n[19] Helpful Reminders to Ensure Integrity of NIH-Supported Research When Using Artificial Intelligence. NIH Extramural Nexus, May 2026.\n\n\n[20] Generative AI policies for journals: Responsible use for authors. Elsevier, August 18, 2026.\n\n\n[21] Using AI Safely and Responsibly in Health Care and Research. AI at Yale.\n\n\n[22] Clarity Prompting Guide. AI at Yale."
+    "text": "Sources\n\n\n[1] Yale’s AI Tools and Resources. AI at Yale.\n\n\n[2] Release Notes v1.0.0. AI at Yale, September 30, 2026.\n\n\n[3] Now Available: New Clarity Chatbots Approved for ePHI Use Cases. AI at Yale, August 13, 2026.\n\n\n[4] Now Available: Claude Enterprise Licenses at Yale. AI at Yale, September 15, 2026.\n\n\n[5] NOT-OD-25-132: Supporting Fairness and Originality in NIH Research Applications. NIH Grants and Funding.\n\n\n[6] Use of AI by Authors. ICMJE Recommendations.\n\n\n[7] Data Classification Guideline (1604 GD.01). Yale Cybersecurity.\n\n\n[8] Choosing the Right AI Tool for Clinical Health Care and Research. AI at Yale.\n\n\n[9] NOT-OD-23-149: The Use of Generative Artificial Intelligence Technologies is Prohibited for the NIH Peer Review Process. NIH Grants and Funding.\n\n\n[10] NOT-OD-25-081: Protecting Human Genomic Data when Developing Generative Artificial Intelligence Tools and Applications. NIH Grants and Funding.\n\n\n[11] Helpful Reminders to Ensure Integrity of NIH-Supported Research When Using Artificial Intelligence. NIH Extramural Nexus, May 2026.\n\n\n[12] Generative AI policies for journals: Responsible use for authors. Elsevier, August 18, 2026.\n\n\n[13] AI Guidance for Library Resources. Yale Library.\n\n\n[14] Using AI Safely and Responsibly in Health Care and Research. AI at Yale.\n\n\n[15] Clarity Prompting Guide. AI at Yale.\n\n\n[16] Clarity Platform. AI at Yale.\n\n\n[17] Consensus. AI at Yale.\n\n\n[18] Clarity update: new web search and preview of beta agents. AI at Yale, November 18, 2026.\n\n\n[19] A 2025 Deep Dive of Consensus: Promises and Pitfalls in AI-Powered Academic Search. Aaron Tay’s Musings about Librarianship, November 15, 2025.\n\n\n[20] Google Gemini for Education and NotebookLM. AI at Yale.\n\n\n[21] Clarity Glossary. AI at Yale.\n\n\n[22] Hallucinations. AI at Yale."
+  },
+  {
+    "objectID": "slides/slides.html#next-class-zotero-and-consensus",
+    "href": "slides/slides.html#next-class-zotero-and-consensus",
+    "title": "AI Tools at Yale for Researchers",
+    "section": "Next class: Zotero and Consensus",
+    "text": "Next class: Zotero and Consensus\nGetting More from Your Zotero Library with Consensus\nWednesday, December 16, 2026, 10:30–11:15 am ET · Online with Carly Schanock, Cushing/Whitney Medical Library\n\nWhat’s new in Zotero 10\nConnect your Zotero library to Consensus\nUse Consensus’s AI features on the papers in your library\n\nBefore class: sign up for Consensus with your Yale or YNHH email, and download Zotero. Eligible for 0.75 CME credits.\nRegister: schedule.yale.edu/event/18061202\n\nMedical Library class, hands-on, registration required (the link is in the confirmation email). Good follow-up for anyone who liked Consensus today. Remove this slide after December 16."
   },
   {
     "objectID": "slides/slides.html#questions-and-feedback",
@@ -103,6 +110,13 @@
     "title": "AI Tools at Yale for Researchers",
     "section": "Questions and feedback",
     "text": "Questions and feedback\n\n\n\nSite: cwml.github.io/ai-overview\nLibrary consults: library.medicine.yale.edu\nClarity help: ai.platforms@yale.edu\nMe: justin.demayo@yale.edu\n\n\n\nFeedback survey"
+  },
+  {
+    "objectID": "slides/slides.html#backup-five-terms-worth-knowing",
+    "href": "slides/slides.html#backup-five-terms-worth-knowing",
+    "title": "AI Tools at Yale for Researchers",
+    "section": "Backup: five terms worth knowing",
+    "text": "Backup: five terms worth knowing\n\nKey terms [21, 22]\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nModel\nThe AI itself: GPT, Claude, Gemini. New versions every few months\n\n\nAgent\nA model that can take steps: search, run code, use tools. In Clarity, the menu of models\n\n\nHallucination\nA confident answer that’s false, such as a made-up citation\n\n\nWeb search\nAnswers based on current web pages, with links, rather than training data alone\n\n\nDeep research\nMany searches, read and summarized into a long, sourced report"
   },
   {
     "objectID": "pages/tools.html",
