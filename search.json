@@ -11,7 +11,7 @@
     "href": "slides/slides.html#whats-changed-since-2025",
     "title": "Gaining Clarity on the AI Landscape at Yale",
     "section": "What’s changed since 2025",
-    "text": "What’s changed since 2025\n\nMore tools. Claude Enterprise, Microsoft 365 Copilot and Consensus joined Clarity, Copilot Chat, Gemini and NotebookLM, now Gemini Notebook [1, 2]\nNew Clarity (October 2026): new models, web search, image generation, voice, custom agents [3]\nPatient data now has approved options: Clarity Health agents and Claude Enterprise’s HIPAA environment [4, 5]\nNew rules from NIH and journals on AI-written applications and papers [6, 7]\n\n\nKeep this to about two minutes. If people took the old “Gaining Clarity” session: GPT-4o, Claude 3.5 and “no web search” are all out of date.\nKey terms (model, agent, hallucination, web search, deep research) are on a backup slide after Questions, if anyone asks."
+    "text": "What’s changed since 2025\n\nMore tools. Claude Enterprise, Microsoft 365 Copilot and Consensus joined Clarity, Copilot Chat, Gemini and NotebookLM, now Gemini Notebook [1, 2]\nNew Clarity (October 2026): new models, web search, image generation, voice, custom agents [3]\nPatient data now has approved options: Clarity Health agents and Claude Enterprise’s HIPAA environment [4, 5]\nNew rules from NIH and journals on AI-written applications and papers [6, 7]\n\n\nKeep this to about two minutes. If people took the 2025 version of this class: GPT-4o, Claude 3.5 and “no web search” are all out of date.\nKey terms (model, agent, hallucination, web search, deep research) are on a backup slide after Questions, if anyone asks."
   },
   {
     "objectID": "slides/slides.html#start-with-your-data",
@@ -270,14 +270,14 @@
     "href": "index.html#pages-on-this-site",
     "title": "AI Tools at Yale",
     "section": "Pages on this site",
-    "text": "Pages on this site\n\n\n\nPage\nWhat’s there\n\n\n\n\nYale’s Tools\nEach Yale tool: how to get it, cost, what it does, data level\n\n\nLiterature Tools\nConsensus, Gemini Notebook and others: what they’re good for and their limits\n\n\nRules\nNIH, journals, Yale data and library-licensed content\n\n\nPrompting\nA prompt structure that works, and a checklist for checking output\n\n\nTry It\nHands-on exercises, with examples for different groups\n\n\nSlides\nThe session slides, to view or download\n\n\nResources\nKey terms, Yale guidance pages and where to get help"
+    "text": "Pages on this site\n\n\n\nPage\nWhat’s there\n\n\n\n\nYale’s Tools\nEach Yale tool: how to get it, cost, what it does, data level\n\n\nLiterature Tools\nConsensus, Gemini Notebook and others: what they’re good for and their limits\n\n\nRules\nNIH, journals, Yale data and library-licensed content\n\n\nPrompting\nA prompt structure that works, and a checklist for checking output\n\n\nTry It\nHands-on exercises, with examples for different groups\n\n\nSlides\nSlides from the Gaining Clarity class, to view or download\n\n\nResources\nKey terms, Yale guidance pages and where to get help"
   },
   {
-    "objectID": "index.html#about-this-session",
-    "href": "index.html#about-this-session",
+    "objectID": "index.html#about-this-site",
+    "href": "index.html#about-this-site",
     "title": "AI Tools at Yale",
-    "section": "About this session",
-    "text": "About this session\nCreated by Justin DeMayo at the Cushing/Whitney Medical Library, Yale School of Medicine. It replaces the earlier “Gaining Clarity on the AI Landscape at Yale” session. To book it for your group, or to send corrections, email justin.demayo@yale.edu."
+    "section": "About this site",
+    "text": "About this site\nCreated by Justin DeMayo at the Cushing/Whitney Medical Library, Yale School of Medicine. It’s a guide to AI tools at Yale that you can use on your own, and a companion to the library’s class “Gaining Clarity on the AI Landscape at Yale”. To book the class for your group, or to send corrections, email justin.demayo@yale.edu."
   },
   {
     "objectID": "pages/literature.html",
@@ -347,7 +347,7 @@
     "href": "pages/resources.html#get-help",
     "title": "Resources",
     "section": "Get help",
-    "text": "Get help\n\nLiterature searching, systematic reviews and AI research tools: Cushing/Whitney Medical Library consults\nConsensus trial questions: marx.reference@yale.edu\nClarity, custom agents and the API: ai.platforms@yale.edu\nPHI and Health agents: hsit-software@yale.edu\nThis session: justin.demayo@yale.edu"
+    "text": "Get help\n\nLiterature searching, systematic reviews and AI research tools: Cushing/Whitney Medical Library consults\nConsensus trial questions: marx.reference@yale.edu\nClarity, custom agents and the API: ai.platforms@yale.edu\nPHI and Health agents: hsit-software@yale.edu\nThis site and the Gaining Clarity class: justin.demayo@yale.edu"
   },
   {
     "objectID": "pages/resources.html#how-this-site-stays-current",
@@ -361,7 +361,7 @@
     "href": "pages/slides.html",
     "title": "Slides",
     "section": "",
-    "text": "Skip to main content\n\n\n\n\n\nView the slides ⬇ Download slides (HTML)\n\n\n\n\n\n\nTipUsing the slides\n\n\n\nPress F for full screen and Esc for an overview of all slides. To save a PDF, add ?print-pdf to the end of the slides’ address and print to PDF (works best in Chrome).\n\n\nThe slides cover the framing for the session. The details, with links to sources, are on the other pages of this site:\n\nYale’s Tools\nLiterature Tools\nRules\nPrompting\nTry It"
+    "text": "Skip to main content\n\n\n\n\n\nView the slides ⬇ Download slides (HTML)\n\n\n\n\n\n\nTipUsing the slides\n\n\n\nPress F for full screen and Esc for an overview of all slides. To save a PDF, add ?print-pdf to the end of the slides’ address and print to PDF (works best in Chrome).\n\n\nThese are the slides from the class “Gaining Clarity on the AI Landscape at Yale”. The details, with links to sources, are on the other pages of this site:\n\nYale’s Tools\nLiterature Tools\nRules\nPrompting\nTry It"
   },
   {
     "objectID": "pages/try-it.html",
